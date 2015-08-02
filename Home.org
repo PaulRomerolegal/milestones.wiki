@@ -1,2 +1,4 @@
 Welcome to the milestones wiki!
 * ** *** [[http://google.com/file.js]]
+
+[[google.com/file.js]]
